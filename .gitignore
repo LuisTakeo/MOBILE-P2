@@ -1,6 +1,2 @@
 app/node_modules/
 .env
-.specify/
-.vscode/
-.github/
-specs/
